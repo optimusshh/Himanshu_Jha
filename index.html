@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himanshu Jha - Cloud & Linux Engineer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="animated-bg"></div>
+
+  <!-- Header / Hero -->
+  <header>
+    <h1>Himanshu Jha</h1>
+    <p class="subtitle">🚀 Cloud & Linux Engineer | DevOps Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <img src="profile.jpg" alt="Himanshu Jha" class="about-image">
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p>
+        I am a <strong>Cloud Engineer & Linux Administrator</strong> at 
+        <b>Zindagi Technologies</b>, passionate about infrastructure, automation, and scalability.  
+        Skilled in Linux, Kubernetes, Ansible, and AWS.  
+        Currently pursuing <b>BCA</b> while gaining real-world IT experience.   
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><b>Cloud:</b> AWS, Azure, GCP</li>
+      <li><b>Linux:</b> Ubuntu, CentOS, RHEL</li>
+      <li><b>Containers:</b> Docker, Kubernetes</li>
+      <li><b>Automation:</b> Ansible, Terraform, YAML</li>
+      <li><b>Programming:</b> Python, Bash, C</li>
+      <li><b>Networking:</b> TCP/IP, DNS, VPNs</li>
+      <li><b>Monitoring:</b> Prometheus, Grafana, ELK</li>
+      <li><b>Version Control:</b> Git, GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Kubernetes Cluster Deployment</h3>
+      <p>Deployed a scalable Kubernetes cluster for microservices, improving system efficiency by 40%.</p>
+      <a href="https://github.com/optimusshh/kubernetes-deployment" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+      <h3>Infrastructure Automation with Ansible</h3>
+      <p>Automated Linux server configuration and deployments, reducing manual effort by 70%.</p>
+      <a href="https://github.com/optimusshh/ansible-automation" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+      <h3>AWS Cloud Cost Optimization</h3>
+      <p>Designed scalable and cost-effective AWS infrastructure, reducing cloud spend by 30%.</p>
+      <a href="https://github.com/optimusshh/cloud-optimization" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <p>📘 Bachelor of Computer Applications (BCA), Expected 2026</p>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li><i class="fa-brands fa-aws"></i> AWS Certified Solutions Architect – Achieved</li>
+      <li><i class="fa-brands fa-redhat"></i> Red Hat Certified System Administrator (RHCSA) – Planning</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <footer id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:aspyinfinite@gmail.com">aspyinfinite@gmail.com</a></p>
+    <a href="https://github.com/optimusshh?tab=repositories" target="_blank" class="btn">View My GitHub</a>
+    <a href="resume.pdf" download class="btn">Download Resume</a>
+    <p>&copy; <span id="year"></span> Himanshu Jha</p>
+  </footer>
+
+  <!-- JS for animations -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    }, { threshold: 0.1 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
